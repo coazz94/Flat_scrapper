@@ -6,7 +6,7 @@
         "filters": {
             "entry_container": {
                 "tag": "div",
-                "class": "col-xl-4"
+                "class": "col-xl-4 col-md-6 mb-gutter"
             }
         },
         "data_fields": {
@@ -22,58 +22,16 @@
                 "tag": "p"
             },
             "flats_available": {
-                "tag": "div",
-                "class": "available-units"
+                "tag": "xx",
+                "class": "xx"
             },
             "option": {
-                "tag": "div",
-                "class": "option-type"
+                "tag": "xx",
+                "class": "xx"
             },
             "link": {
                 "tag": "a",
                 "class": "card",
-                "attribute": "href"
-            }
-        }
-    },
-    {
-        "name": "Frieden",
-        "url": "https://frieden.at/projekte?pt=mietemitkaufoption&pt=kauf&pt=mietemitgesetzlicherkaufoption&st=Niederösterreich",
-        "prefix": "https://frieden.at",
-        "filters": {
-            "result_container": {
-                "tag": "div",
-                "class": "projects-list"
-            },
-            "entry_container": {
-                "tag": "div",
-                "class": "project-item"
-            }
-        },
-        "data_fields": {
-            "status": {
-                "tag": "div",
-                "class": "project-status"
-            },
-            "address": {
-                "tag": "h3",
-                "class": "project-title"
-            },
-            "district": {
-                "tag": "div",
-                "class": "project-location"
-            },
-            "flats_available": {
-                "tag": "div",
-                "class": "project-units"
-            },
-            "option": {
-                "tag": "div",
-                "class": "project-type"
-            },
-            "link": {
-                "tag": "a",
-                "class": "project-link",
                 "attribute": "href"
             }
         }
@@ -85,29 +43,28 @@
         "filters": {
             "entry_container": {
                 "tag": "div",
-                "class": "col-lg-4 col-sm-6 col-xs-12"
+                "class": "col-md-4 col-sm-6 col-xs-12"
             }
         },
         "data_fields": {
             "status": {
                 "tag": "div",
-                "class": "tile-ribbon"
+                "class": "italic tile-ribbon tile-ribbon-dark"
             },
             "address": {
-                "tag": "span",
-                "class": "tile-address"
+                "tag": "div",
+                "class": "address"
             },
             "district": {
-                "tag": "span",
-                "class": "tile-address"
+                "tag": "span"
             },
             "flats_available": {
                 "tag": "div",
-                "class": "top-tile-ribbon"
+                "class": "col-xs-6 left-column"
             },
             "option": {
-                "tag": "span",
-                "class": "building-tile-marketing-title"
+                "tag": "div",
+                "class": "title"
             },
             "link": {
                 "tag": "a",
