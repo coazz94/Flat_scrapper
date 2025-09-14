@@ -1,5 +1,6 @@
 import requests
-from bs4 import BeautifulSoup
+
+# from bs4 import BeautifulSoup
 import pandas as pd
 
 
@@ -31,3 +32,18 @@ def save_soup_to_file(soup, filename="soup.html", path="data/soups/"):
     with open(path + filename, "w", encoding="utf-8") as file:
         file.write(str(soup))
     print(f"Soup saved to {filename}")
+
+
+def find_tag_selenium(parent, field):
+    if not field or not field.get("tag"):
+        return None
+    elements = parent.find_elements(By.TAG_NAME, field["tag"])
+    if "class" in field and field["class"]:
+        elements = [
+            el for el in elements if field["class"] in el.get_attribute("class")
+        ]
+    return elements[0] if elements else None
+
+
+def clean_tag_text_selenium(tag):
+    return tag.text.strip() if tag else None
