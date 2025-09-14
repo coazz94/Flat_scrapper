@@ -1,0 +1,119 @@
+[
+    {
+        "name": "Gesiba",
+        "url": "https://www.gesiba.at/immobilien/wohnungen?filter%5Bbetreuung%5D=0",
+        "prefix": "https://www.gesiba.at",
+        "filters": {
+            "entry_container": {
+                "tag": "div",
+                "class": "col-xl-4 col-md-6 mb-gutter"
+            }
+        },
+        "data_fields": {
+            "status": {
+                "tag": "div",
+                "class": "d-flex seperated"
+            },
+            "address": {
+                "tag": "h3",
+                "class": "card-title"
+            },
+            "district": {
+                "tag": "p"
+            },
+            "flats_available": {
+                "tag": "div",
+                "class": "available-units"
+            },
+            "option": {
+                "tag": "div",
+                "class": "option-type"
+            },
+            "link": {
+                "tag": "a",
+                "class": "card",
+                "attribute": "href"
+            }
+        }
+    },
+    {
+        "name": "Frieden",
+        "url": "https://frieden.at/projekte?pt=mietemitkaufoption&pt=kauf&pt=mietemitgesetzlicherkaufoption&st=Niederösterreich",
+        "prefix": "https://frieden.at",
+        "filters": {
+            "result_container": {
+                "tag": "div",
+                "class": "projects-list"
+            },
+            "entry_container": {
+                "tag": "div",
+                "class": "project-item"
+            }
+        },
+        "data_fields": {
+            "status": {
+                "tag": "div",
+                "class": "project-status"
+            },
+            "address": {
+                "tag": "h3",
+                "class": "project-title"
+            },
+            "district": {
+                "tag": "div",
+                "class": "project-location"
+            },
+            "flats_available": {
+                "tag": "div",
+                "class": "project-units"
+            },
+            "option": {
+                "tag": "div",
+                "class": "project-type"
+            },
+            "link": {
+                "tag": "a",
+                "class": "project-link",
+                "attribute": "href"
+            }
+        }
+    },
+    {
+        "name": "Wohnen.at",
+        "url": "https://www.wohnen.at/angebot/unser-wohnungsangebot/",
+        "prefix": "https://www.wohnen.at",
+        "filters": {
+            "entry_container": {
+                "tag": "div",
+                "class": "col-lg-4 col-sm-6 col-xs-12"
+            }
+        },
+        "data_fields": {
+            "status": {
+                "tag": "div",
+                "class": "tile-ribbon"
+            },
+            "address": {
+                "tag": "span",
+                "class": "tile-address"
+            },
+            "district": {
+                "tag": "span",
+                "class": "tile-address"
+            },
+            "flats_available": {
+                "tag": "div",
+                "class": "top-tile-ribbon"
+            },
+            "option": {
+                "tag": "span",
+                "class": "building-tile-marketing-title"
+            },
+            "link": {
+                "tag": "a",
+                "class": "unstyled",
+                "attribute": "href"
+            }
+        }
+    }
+]
