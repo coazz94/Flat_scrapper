@@ -37,7 +37,7 @@
         }
     },
     {
-        "name": "Wohnen.at",
+        "name": "Neues Leben",
         "url": "https://www.wohnen.at/angebot/unser-wohnungsangebot/",
         "prefix": "https://www.wohnen.at",
         "filters": {
@@ -65,6 +65,44 @@
             "option": {
                 "tag": "div",
                 "class": "title"
+            },
+            "link": {
+                "tag": "a",
+                "class": "unstyled",
+                "attribute": "href"
+            }
+        }
+    },
+    {
+        "name": "ÖSW",
+        "url": "https://www.oesw.at/immobilienangebot/in-bau.html",
+        "prefix": "https://www.oesw.at",
+        "filters": {
+            "entry_container": {
+                "tag": "li",
+                "class": "external"
+            }
+        },
+        "data_fields": {
+            "status": {
+                "tag": "div",
+                "class": "italic tile-ribbon tile-ribbon-dark"
+            },
+            "address": {
+                "tag": "span",
+                "class": "adr-2 anim"
+            },
+            "district": {
+                "tag": "span",
+                "class": "adr-1 anim"
+            },
+            "flats_available": {
+                "tag": "xx",
+                "class": "xx"
+            },
+            "option": {
+                "tag": "div",
+                "class": "desc-1"
             },
             "link": {
                 "tag": "a",

@@ -19,7 +19,7 @@ def main():
     edge_options.add_argument("--headless")
     driver = webdriver.Edge(options=edge_options)
 
-    for link in links:  # Process only the first link for now
+    for link in links[2:3]:
         # load the page
         driver.get(link["url"])
         # Wait for page to load
